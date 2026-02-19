@@ -1,0 +1,11 @@
+client/enquiry_webPage/node_modules
+server/node_modules
+
+client/enquiry_webPage/.env
+server/.env
+
+client/enquiry_webPage/dist
+server/dist
+
+client/enquiry_webPage/.DS_Store
+server/.DS_Store
